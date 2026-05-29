@@ -12,16 +12,16 @@ const SCHOOL_THEME = {
 const BRANCHES = [
   {
     id: 'abuja-main',
-    name: 'Abuja International Campus',
+    name: 'Abuja Campus',
     location: 'Maitama, Abuja',
-    type: 'Nursery, Primary, Secondary & Tahfiz',
+    type: 'Nursery, Primary, Secondary',
     description: 'Our flagship campus featuring state-of-the-art laboratories and Olympic-standard sports facilities.',
     principal: 'Dr. Chinedu Okoro',
     phone: '+234 800 000 1111'
   },
   {
     id: 'lagos-lekki',
-    name: 'Lekki Peninsula Branch',
+    name: 'Lekki Branch',
     location: 'Lekki Phase 1, Lagos',
     type: 'Nursery, Primary, Secondary',
     description: 'A serene learning environment focused on early years development and British-Nigerian curriculum integration.',
@@ -30,9 +30,9 @@ const BRANCHES = [
   },
   {
     id: 'kano-tahfiz',
-    name: 'Kano Excellence Center',
+    name: 'Kano Center',
     location: 'Nassarawa GRA, Kano',
-    type: 'Nursery, Primary, Secondary & Tahfiz',
+    type: 'Nursery, Primary, Secondary',
     description: 'Specialized center for academic excellence and advanced Quranic Hifz programs.',
     principal: 'Sheikh Ibrahim Musa',
     phone: '+234 800 000 3333'
@@ -83,7 +83,7 @@ export const BranchesPage = () => (
                 
                  <a href='/dashboard/main' target="_blank" rel="noopener noreferrer">
                  <button className="border border-slate-200 px-6 py-2 rounded-lg text-sm 
-                 text-white font-bold">Existing Student? Login</button></a>
+                 text-white font-bold  max-sm:w-full">Existing Student? Login</button></a>
 
               </div>
             </div>

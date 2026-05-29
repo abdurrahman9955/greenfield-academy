@@ -35,7 +35,7 @@ export const AboutPage = () => (
         <div className="mt-20 p-12 bg-navy-900 rounded-3xl text-white relative overflow-hidden" 
         style={{ backgroundColor: SCHOOL_THEME.primary }}>
           <div className="relative z-10">
-            <h3 className="text-3xl font-bold mb-6">Our Core Values</h3>
+            <h3 className="text-xl sm:text-3xl font-bold mb-6">Our Core Values</h3>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
               {['Integrity', 'Innovation', 'Excellence', 'Character'].map((val, i) => (
                 <div key={i} className="text-center">

@@ -55,7 +55,7 @@ export const Footer = () => (
           <ul className="space-y-4 text-slate-100 text-sm">
             <li className="flex items-start gap-3">
               <MapPin size={18} className="text-gold-500 mt-1" />
-              <span>Plot 1204, Gana Street, Maitama, Abuja, Nigeria.</span>
+              <span>Plot 1204, Gana Street, Maitama, Abuja.</span>
             </li>
             <li className="flex items-center gap-3">
               <Phone size={18} className="text-gold-500" />
@@ -80,7 +80,7 @@ export const Footer = () => (
 
       <div className="pt-10 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-6">
         <p className="text-slate-200 text-xs">
-          © {new Date().getFullYear()} Greenfield International Schools. All rights reserved. 
+          © {new Date().getFullYear()} Greenfield International. All rights reserved. 
         </p>
         <div className="flex items-center gap-2">
           <Globe size={14} className="text-slate-200" />

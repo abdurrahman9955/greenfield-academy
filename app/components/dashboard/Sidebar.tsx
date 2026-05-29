@@ -41,7 +41,7 @@ const Sidebar: React.FC<SidebarProps> = ({ isOpen, onClose }) => {
       items: [
         { name: 'Students Details', href: '/dashboard/students', icon: User3  },
         { name: 'Teachers & Roles', href: '/dashboard/teachers', icon: UserGroupIcon },
-        { name: 'Admission System', href: '/dashboard/admissions', icon: PlusCircleIcon },
+        { name: 'Admin System', href: '/dashboard/admissions', icon: PlusCircleIcon },
         { name: 'Message & Letter', href: '/dashboard/messages', icon: ChatBubbleLeftRightIcon },
       ],
     },

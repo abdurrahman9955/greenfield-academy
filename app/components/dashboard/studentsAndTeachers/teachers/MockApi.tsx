@@ -401,23 +401,7 @@ export const fetchTeachersData = async (): Promise<Teacher[]> => {
           email: 'amina.lawal@example.com',
           gender: 'Female',
           dateOfBirth: '1995-08-18'
-        },
-        // {
-        //   teacherId: 'TCH-025',
-        //   fullName: 'Abubakar Idris',
-        //   branch: 'Kaduna',
-        //   level: 'Secondary',
-        //   assignedClass: 'JSS 1 B',
-        //   subject: 'Basic Technology',
-        //   qualifications: ['B.Sc Engineering'],
-        //   role: 'Teacher',
-        //   stateOfOrigin: 'Kaduna',
-        //   status: 'Active',
-        //   phone: '08252345678',
-        //   email: 'abubakar.idris@example.com',
-        //   gender: 'Male',
-        //   dateOfBirth: '1987-04-07'
-        // }
+        }
       ]);
     }, 800);
   });

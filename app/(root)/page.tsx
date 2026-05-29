@@ -19,7 +19,7 @@ const SCHOOL_THEME = {
 
 const NEWS = [
   { id: 1, 
-    title: 'Annual Inter-House Sports 2024', 
+    title: 'Annual Inter-House Sports', 
     date: 'Oct 15, 2023', 
     excerpt: 'A celebration of athleticism and teamwork at our Abuja campus.', 
     tag: 'Events',
@@ -27,7 +27,7 @@ const NEWS = [
    },
 
   { id: 2, 
-    title: 'Outstanding IGCSE Results', 
+    title: 'Outstanding Results', 
     date: 'Sep 28, 2023', 
     excerpt: '98% of our students achieved A*-C grades in the recent exams.', 
     tag: 'Academic',
@@ -178,7 +178,7 @@ export default function App() {
                       hover:bg-slate-800 transition-all shadow-lg"
                       style={{ backgroundColor: SCHOOL_THEME.primary }}
                     >
-                      Submit Expression of Interest
+                      Submit Interest
                     </button>
                     <p className="text-[10px] text-center text-slate-100 mt-4 uppercase tracking-widest">
                       A member of our admissions team will contact you within 24 hours.</p>
