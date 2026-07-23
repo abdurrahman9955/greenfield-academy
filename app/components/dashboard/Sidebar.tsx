@@ -78,8 +78,8 @@ const Sidebar: React.FC<SidebarProps> = ({ isOpen, onClose }) => {
         <div className={`p-5 flex items-center justify-between
                           ${theme === 'dark' ? 'bg-zinc-900 text-white' : 'bg-white text-zinc-600'}
                           border-b ${theme === 'dark' ? 'border-zinc-700 ' : 'border-zinc-200'}`}>
-          <Link href="/" className="text-2xl font-extrabold text-brand-primary">
-          <p className='flex flex-row'> <HomeIcon size={30}/>  <span className='ml-2'>Greenfield</span></p> 
+          <Link href="/dashboard/main" className="text-lg font-extrabold text-brand-primary">
+          <p className='flex flex-row'> <HomeIcon size={26}/>  <span className='ml-2'>InfoBeatLive</span></p> 
           </Link>
          
           <button onClick={onClose} className="lg:hidden p-2 -ml-10

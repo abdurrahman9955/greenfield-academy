@@ -33,11 +33,11 @@ export const Navbar = ({ activePage }: NavbarProps) => {
         <div className="flex items-center gap-3 cursor-pointer group">
           <div className="w-10 h-10 bg-amber-500 rounded-lg flex items-center justify-center font-bold text-xl 
           text-zinc-950 shadow-[0_0_15px_rgba(245,158,11,0.3)] transition-transform group-hover:scale-105">
-            L
+            I
           </div>
           <div>
-            <span className="text-xl font-medium tracking-tight block leading-none text-zinc-50">GREENFIELD</span>
-            <span className="text-[9px] tracking-[0.3em] font-medium uppercase text-zinc-400">International</span>
+            <span className="text-xl font-medium tracking-tight block leading-none text-zinc-50">INFOBEATLIVE</span>
+            <span className="text-[9px] tracking-[0.3em] font-medium uppercase text-zinc-400">SCHOOL PLATFORMS</span>
           </div>
         </div>
       </a>

@@ -113,7 +113,7 @@ export default function App() {
             <div className="container mx-auto px-6 py-6">
                <div className="max-w-4xl mx-auto text-center mb-10">
                   <SectionHeading subtitle="Enroll Today" title="Start Your Child's Journey of Excellence" centered />
-                  <p className="text-slate-100">Admission into Greenfield International Schools is competitive 
+                  <p className="text-slate-100">Admission into InfoBeatLive International Schools is competitive 
                   and based on merit. We seek to enroll students who show academic potential and strong character.</p>
                </div>
                

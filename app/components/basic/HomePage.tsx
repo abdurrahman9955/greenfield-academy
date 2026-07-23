@@ -55,7 +55,7 @@ export const HomePage = () => {
             </h1>
             
             <p className="text-zinc-400 text-lg md:text-xl mb-10 leading-relaxed max-w-xl font-light">
-              Greenfield provides a world-class educational ecosystem. We blend advanced digital integration 
+              Infobeatlive provides a world-class educational ecosystem. We blend advanced digital integration 
               with uncompromising academic excellence.
             </p>
             

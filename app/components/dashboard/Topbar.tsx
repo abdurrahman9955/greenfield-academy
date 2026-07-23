@@ -49,7 +49,7 @@ interface TopbarProps { onMenuToggle: () => void }
         >
           <Bars3Icon className="h-6 w-6" />
         </button>
-         <span className="ml-3 text-xl font-bold text-brand-primary md:hidden">Greenfield</span>
+         <span className="ml-3 text-xl font-bold text-brand-primary md:hidden">InfoBeatLive</span>
       </div>
   
       <div className="hidden md:flex items-center flex-grow max-w-md mx-4">

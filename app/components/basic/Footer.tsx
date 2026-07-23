@@ -8,7 +8,7 @@ export const Footer = () => (
           <div className="flex items-center gap-2">
           
             <div>
-              <span className="text-xl font-bold tracking-tighter block leading-none"> Greenfield </span>
+              <span className="text-xl font-bold tracking-tighter block leading-none"> InfoBeatLive </span>
               <span className="text-[10px] tracking-[0.2em] font-medium uppercase text-slate-400"> International Schools </span>
             </div>
           </div>
@@ -63,7 +63,7 @@ export const Footer = () => (
             </li>
             <li className="flex items-center gap-3">
               <Mail size={18} className="text-gold-500" />
-              <span>admissions@greenfieldschools.ng</span>
+              <span>admissions@infobeatliveschools.ng</span>
             </li>
              <li className="flex items-center gap-3">
               <Mail size={18} className="text-gold-500" />
@@ -80,7 +80,7 @@ export const Footer = () => (
 
       <div className="pt-10 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-6">
         <p className="text-slate-200 text-xs">
-          © {new Date().getFullYear()} Greenfield International. All rights reserved. 
+          © {new Date().getFullYear()} infobeatlive schools. All rights reserved. 
         </p>
         <div className="flex items-center gap-2">
           <Globe size={14} className="text-slate-200" />
